@@ -1,42 +1,36 @@
-<div align="center">
+# Hi, I'm Ruan Collaço 👋
 
-# Oi, eu sou o Ruan Collaço 👋
+<p align="center">
+    <em>Developer</em>
+</p>
 
-Desenvolvedor em construção, transformando ideias em projetos reais, um passo de cada vez.
-
-</div>
+<p align="center">
+    <code>JavaScript</code> • <code>Python</code> • <code>PostgreSQL</code> • <code>React.js</code></br> <code>MongoDB</code> • <code>Linux</code> • <code>Bash</code> • <code>APIs</code> • <code>Express</code>
+</p>
 
 ## About me
 
-- 💻 Gosto de transformar ideias em páginas e projetos que fazem sentido para as pessoas.
-- 📚 Estou construindo meu portfólio para registrar meus projetos, meus estudos e minha evolução na área de tecnologia.
-- 🔎 Curioso por natureza: gosto de aprender na prática, testar coisas novas e melhorar um pouquinho a cada dia.
+- 💻 I enjoy turning ideas into pages and projects that make sense for people.
+- 📚 I'm building my portfolio to keep track of my projects, my studies, and my growth in tech.
+- 🔎 Naturally curious: I like learning by doing, trying new things, and getting a little better every day.
 
 <div align="center">
 
 ## Developer
 
-Atualmente estou focado em evoluir como desenvolvedor, estudando e praticando:
+Right now I'm focused on growing as a developer, studying and practicing:
 
-- **Front-end:** <code>HTML</code>, <code>CSS</code>, <code>JavaScript</code>, <code>React</code>, <code>TypeScript</code> e <code>Tailwind CSS</code>.
-- **Back-end:** <code>lógica de programação</code>, <code>Node.js</code>, <code>APIs</code> e <code>banco de dados</code> (em estudo).
-- **Na prática:** criando projetos para aprender de verdade e compartilhar minha jornada.
+- **Front-end:** <code>HTML</code>, <code>CSS</code>, <code>JavaScript</code>, <code>React</code>, <code>TypeScript</code>, and <code>Tailwind CSS</code>.
+- **Back-end:** <code>programming logic</code>, <code>Node.js</code>, <code>APIs</code>, and <code>databases</code> (currently studying).
+- **Hands-on:** building projects to learn for real and share my journey.
 
-## Habilidades
+## Featured projects
 
-| Área | Tecnologias / conhecimentos |
-| --- | --- |
-| **Front-end** | <code>HTML</code>, <code>CSS</code>, <code>JavaScript</code>, <code>React</code>, <code>TypeScript</code>, <code>Tailwind CSS</code>, <code>Vite</code> |
-| **Back-end** | <code>Python</code>, <code>Node.js</code>, <code>APIs</code> (estudos/projetos) |
-| **Ferramentas** | <code>Git</code>, <code>GitHub</code>, <code>VS Code</code> |
+- **[Donut-Spin](https://github.com/Ruanll-G/Donut-Spin)** — a rework of a spinning ASCII donut in Python.
+- **[Projeto-Spotify](https://github.com/Ruanll-G/Projeto-Spotify)** — a back-end study with an API to talk to the front-end.
+- **[Flight Filter](https://buscador-passagens.streamlit.app/)** — a flight ticket filter built with Python and Streamlit.
 
-## Projetos em destaque
-
-- **[Donut-Spin](https://github.com/Ruanll-G/Donut-Spin)** — reformulação de um donut giratório em ASCII para Python.
-- **[Projeto-Spotify](https://github.com/Ruanll-G/Projeto-Spotify)** — estudo de back-end com API para comunicação com o front.
-- **[Filtro de Passagens](https://buscador-passagens.streamlit.app/)** — filtro de passagens aéreas com Python e Streamlit.
-
-## Onde me encontrar
+## Find me here
 
 - GitHub: [@Ruanll-G](https://github.com/Ruanll-G)
 
