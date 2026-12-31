@@ -11,33 +11,24 @@
 </p>
 
 <p align="center">
-    <a href="https://www.instagram.com/ruan.gco/">Instagram</a> • <a href="URL_DO_SEU_SITE">Website</a>
+    <a href="https://www.instagram.com/ruan.gco/"><img src="https://img.shields.io/badge/Instagram-ruan.gco-F6EDE0?style=for-the-badge&logo=instagram&logoColor=E4405F&labelColor=2F333B" alt="Instagram"></a>
+    <a href="https://ruan-gco.vercel.app/"><img src="https://img.shields.io/badge/Website-ruan--gco-F6EDE0?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=2F333B" alt="Website"></a>
 </p>
 
-## About me
+## 👋 About me
 
 - 💻 I enjoy turning ideas into pages and projects that make sense for people.
 - 📚 I'm building my portfolio to keep track of my projects, my studies, and my growth in tech.
 - 🔎 Naturally curious: I like learning by doing, trying new things, and getting a little better every day.
 
-<div align="center">
+## 🚀 Featured projects
 
-## Developer
+- 🍩 **[Donut-Spin](https://github.com/Ruanll-G/Donut-Spin)**: a spinning ASCII donut reworked in Python.
+- 🎧 **[Projeto-Spotify](https://github.com/Ruanll-G/Projeto-Spotify)**: a back-end study with an API talking to the front-end.
+- ✈️ **[Flight Filter](https://buscador-passagens.streamlit.app/)**: a flight ticket filter built with Python and Streamlit.
 
-Right now I'm focused on growing as a developer, studying and practicing:
+## 🔗 Find me here
 
-- **Front-end:** <code>HTML</code>, <code>CSS</code>, <code>JavaScript</code>, <code>React</code>, <code>TypeScript</code>, and <code>Tailwind CSS</code>.
-- **Back-end:** <code>programming logic</code>, <code>Node.js</code>, <code>APIs</code>, and <code>databases</code> (currently studying).
-- **Hands-on:** building projects to learn for real and share my journey.
-
-## Featured projects
-
-- **[Donut-Spin](https://github.com/Ruanll-G/Donut-Spin)** — a rework of a spinning ASCII donut in Python.
-- **[Projeto-Spotify](https://github.com/Ruanll-G/Projeto-Spotify)** — a back-end study with an API to talk to the front-end.
-- **[Flight Filter](https://buscador-passagens.streamlit.app/)** — a flight ticket filter built with Python and Streamlit.
-
-## Find me here
-
-- GitHub: [@Ruanll-G](https://github.com/Ruanll-G)
-
-</div>
+- 🐙 GitHub: [@Ruanll-G](https://github.com/Ruanll-G)
+- 📸 Instagram: [@ruan.gco](https://www.instagram.com/ruan.gco/)
+- 🌐 Website: [ruan-gco.vercel.app](https://ruan-gco.vercel.app/)
