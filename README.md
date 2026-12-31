@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-    <a href="https://www.instagram.com/ruan.gco/"><img src="https://img.shields.io/badge/Instagram-ruan.gco-F6EDE0?style=for-the-badge&logo=instagram&logoColor=E4405F&labelColor=2F333B" alt="Instagram"></a>
-    <a href="https://ruan-gco.vercel.app/"><img src="https://img.shields.io/badge/Website-ruan--gco-F6EDE0?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=2F333B" alt="Website"></a>
+    <a href="https://www.instagram.com/ruan.gco/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+    <a href="https://ruan-gco.vercel.app/"><img src="https://img.shields.io/badge/Website-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
 </p>
 
 ## 👋 About me
