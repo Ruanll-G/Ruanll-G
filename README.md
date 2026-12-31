@@ -1,4 +1,6 @@
-# Hi, I'm Ruan Collaço 👋
+<p>
+    <img src="assets/banner.png" alt="Ruan Collaço Banner" width="100%">
+</p>
 
 <p align="center">
     <em>Developer</em>
@@ -6,6 +8,10 @@
 
 <p align="center">
     <code>JavaScript</code> • <code>Python</code> • <code>PostgreSQL</code> • <code>React.js</code></br> <code>MongoDB</code> • <code>Linux</code> • <code>Bash</code> • <code>APIs</code> • <code>Express</code>
+</p>
+
+<p align="center">
+    <a href="https://www.instagram.com/ruan.gco/">Instagram</a> • <a href="URL_DO_SEU_SITE">Website</a>
 </p>
 
 ## About me
